@@ -2216,7 +2216,7 @@ section.hp-subscribe {
   gap: 0;
   padding: 0;
   min-height: 250px;
-  background: #16130f;
+  background: var(--surface);
   border: 1px solid rgba(201,168,76,0.35);
 }
 .hp-subscribe-text { padding: 2.2rem 2.4rem; justify-content: center; gap: 0.45rem; z-index: 1; }
@@ -2227,15 +2227,15 @@ section.hp-subscribe {
 .hp-subscribe-msg { color: #bdb3a0; }
 .hp-subscribe-art {
   width: 100%; height: 100%; object-fit: cover; object-position: 40% 40%;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%);
-          mask-image: linear-gradient(90deg, transparent 0%, #000 38%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.5) 46%, #000 80%);
+          mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.5) 46%, #000 80%);
 }
 @media (max-width: 800px) {
   /* section.hp-subscribe above is (0,1,1); a bare class here never won */
   section.hp-subscribe { grid-template-columns: minmax(0, 1fr); }
   .hp-subscribe-art { order: -1; height: 190px;
-    -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
-            mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
+    -webkit-mask-image: linear-gradient(180deg, #000 30%, rgba(0,0,0,0.45) 68%, transparent 96%);
+            mask-image: linear-gradient(180deg, #000 30%, rgba(0,0,0,0.45) 68%, transparent 96%); }
   .hp-subscribe-text { padding: 0.5rem 1.4rem 1.8rem; }
 }
 
@@ -2508,7 +2508,7 @@ section.hp-subscribe {
 .hp-split > #updates {
   display: flex;
   flex-direction: column;
-  background: #16130f;
+  background: var(--surface);
   border: 1px solid rgba(201,168,76,0.35);
   border-radius: 10px;
   overflow: hidden;
@@ -2520,15 +2520,15 @@ section.hp-subscribe {
   height: 190px;
   object-fit: cover;
   object-position: 50% 32%;
-  -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent 100%);
-          mask-image: linear-gradient(180deg, #000 58%, transparent 100%);
+  -webkit-mask-image: linear-gradient(180deg, #000 26%, rgba(0,0,0,0.45) 64%, transparent 94%);
+          mask-image: linear-gradient(180deg, #000 26%, rgba(0,0,0,0.45) 64%, transparent 94%);
 }
 /* the card stays dark in both themes, like the subscribe block beside it */
 .hp-split > #updates .hp-section-head { margin: -1.4rem 0 1rem; }
 .hp-split > #updates .hp-section-head h2 { color: #f1ece2; }
 .hp-split > #updates .upd-text { color: #e8e2d6; }
 .hp-split > #updates .upd-date { color: #d8b964; opacity: 1; }
-.hp-split > #updates .upd-row::before { box-shadow: 0 0 0 3px #16130f; }
+.hp-split > #updates .upd-row::before { box-shadow: 0 0 0 3px var(--surface); }
 .hp-split > #updates .upd-list { max-width: 29rem; margin: 0 auto; }
 .hp-split > #updates .hp-all { margin-top: 1rem; }
 
@@ -2553,8 +2553,8 @@ section.hp-subscribe {
   }
   .hp-split > .hp-subscribe .hp-subscribe-art {
     order: -1; height: 100%; min-height: 0; object-position: 45% 35%;
-    -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
-            mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+    -webkit-mask-image: linear-gradient(180deg, #000 30%, rgba(0,0,0,0.45) 68%, transparent 96%);
+            mask-image: linear-gradient(180deg, #000 30%, rgba(0,0,0,0.45) 68%, transparent 96%);
   }
   .hp-split > .hp-subscribe .hp-subscribe-text {
     padding: 0 1.9rem 1.8rem;
