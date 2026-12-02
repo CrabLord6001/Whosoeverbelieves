@@ -642,5 +642,117 @@ const searchIndex = [
     url: "/debate",
     tags: ["Study Tools", "Apologetics"],
     content: `A free tool for moderating online debates. Build the format block by block: introduction, opening statements, cross-examination, audience questions, rebuttals and closing statements. Set who takes part in each block and how long they hold the floor, then run the debate against a clock that chimes at a warning mark and at zero. Decide in advance what happens when a speaker runs over: stay flexible and let the moderator decide, compensate the other side with the same amount of time, or cut the speaker off at zero. Tag slides, scripts and handouts to the blocks they belong to so they come up when that block does. Keep a moderator checklist of what to confirm before you start. The run log records planned against actual time for every block, who held the floor, who ran over and how far into the debate each block ended, so it lines up with a recording made in OBS. Save formats as templates and reuse them. Works in the browser, nothing is uploaded, built for Discord and YouTube debates.`
+  },
+  {
+    title: "Theological Glossary",
+    excerpt: "Definitions of terms in biblical studies and theology, from typology to the millennium",
+    url: "/free-grace-glossary",
+    tags: ["Bibliology", "Soteriology", "Theology Proper", "Eschatology", "Apologetics"],
+    content: `Theological glossary. Definitions of terms used in biblical studies and theology, searchable and filterable by category. Amillennialism — No literal thousand-year reign; Revelation 20 read symbolically. Amyraldianism — Four-point Calvinism, or hypothetical universalism. Antinomianism — "Against the law" — a charge often made against Free Grace. Apocrypha — Books in Catholic and Orthodox Bibles not in the Hebrew canon. Aseity — God's self-existence and independence. Assurance of Salvation — Confidence in one's eternal destiny. Barthianism — Scripture as witness to revelation rather than revelation itself. Bema Seat — The judgment of believers for rewards, not salvation. Cessationism — The view that the sign gifts ended with the apostolic age. Chiasm (χιασμός / chiasmos) — Inverted parallelism, where elements repeat in reverse. Continuationism — The view that all the spiritual gifts continue today. Covenant Theology — Scripture organized around the covenants, with one people of God. Decisionism — Common misunderstanding that salvation involves ritual decisions. Diatribe (διατριβή / diatribē) — Arguing by answering an imagined objector. Dispensationalism (οἰκονομία / oikonomia, “stewardship”) — Scripture unfolding in distinct administrations, with Israel and the church kept distinct. Docetism (δοκέω / dokeō, “to seem”) — The early error that Christ only appeared to be human. Ebionitism (Hebrew אֶבְיוֹן / ebyon, “poor”) — The early error that Christ was a man and not God. Eternal Conscious Torment (ECT) — Traditional view of Hell. Eternal Security — Once saved, always saved — the biblical basis explained. Faith (πίστις / pisteúō) — Belief, being persuaded of a truth. General Revelation — What God shows of Himself to everyone, apart from Scripture. Glossolalia (γλώσσαις λαλεῖν / glōssais lalein) — Speaking in tongues, and the debate over what it was. Hesychasm (ἡσυχία / hēsychia, “stillness”) — The Orthodox discipline of stillness and the Jesus Prayer. Illegitimate Totality Transfer — Loading every possible sense of a word into one verse. Inaugurated Eschatology — The kingdom already begun and not yet consummated. Inclusio (Latin: “a shutting in”) — A repeated phrase that brackets a passage. Ipsissima Verba (Latin: “the very words themselves”) — The view that a Gospel records Jesus' exact words. Ipsissima Vox (Latin: “the very voice”) — Jesus' own meaning in the Gospel writer's wording. Justification — God's legal declaration of righteousness by faith alone. Kenosis — The self-emptying of Christ in His incarnation. Lectio Divina (Latin: “divine reading”) — A monastic practice of slow, prayerful Bible reading. Litotes (λιτότης / litotēs) — Understatement that affirms by denying its opposite. Lordship Salvation — The view Free Grace theology directly challenges. Original Sin — The effect of Adam's sin on all humanity. Panentheism — The belief that the world exists within God. Pantheism — The belief that God and the universe are the same. Perspicuity of Scripture — Scripture's saving message is clear to the ordinary reader. Plenary Verbal Inspiration (θεόπνευστος / theopneustos) — All of Scripture inspired, down to its words. Postmillennialism — Christ returns after the gospel has Christianized the age. Premillennialism — Christ returns before a literal thousand-year reign on earth. Preterism (Latin: praeter, “past”) — Prophecy fulfilled in the past, chiefly in AD 70. Progressive Dispensationalism — Dispensationalism revised, with the Davidic reign already begun. Propitiation (ἱλασμός / hilasmos) — Christ's satisfaction of God's wrath against sin. Pseudepigrapha — Writings falsely attributed to a famous author. Regeneration (παλιγγενεσία / palingenesia) — The new birth that happens at the moment of faith. Repentance (μετάνοια / metanoia) — Turning towards God, though never a condition of eternal life. Root Fallacy — The assumption that the word parts define the meaning. Sanctification — Growth in holiness — distinct from justification. Septuagint (Latin: septuaginta, “seventy”) — The Greek Old Testament the apostles quoted. Special Revelation — God's self-disclosure in word and in His Son. Textual Criticism — Recovering the original wording from the manuscripts. Theodicy — Defending God's goodness in light of the problem of evil. Total Depravity — The "T" in TULIP and the Reformed doctrine of inability. Typology (τύπος / typos) — An Old Testament pattern designed to prefigure Christ.`
+  },
+  {
+    title: "Biblical Greek Studies",
+    excerpt: "Interactive tools for studying NT Greek with Mounce's Basics of Biblical Greek",
+    url: "/greek/",
+    tags: ["Study Tools", "Greek Exegesis"],
+    content: `Interactive tools for studying New Testament Greek using Mounce's Basics of Biblical Greek — vocabulary flashcards, verb parsing drills, and more. Interactive Learning Tools Greek Vocab Flashcards Greek Verb Parsing Flowchart Koine Greek Resources Basics of Biblical Greek - Notes Textual Variant Charts Exegetical Notes Galatians — Greek Exegesis James — Greek Exegesis Titus — Greek Exegesis 1 John — Greek Exegesis Why Study the Greek New Testament?`
+  },
+  {
+    title: "James — Greek Exegesis",
+    excerpt: "Verse-by-verse Greek exegesis of James from the Byzantine text",
+    url: "/greek/james/",
+    tags: ["Greek Exegesis"],
+    content: `Verse-by-verse Greek exegesis of the Epistle of James (Byzantine text): parsing, sentence diagrams, textual notes, and commentary.`
+  },
+  {
+    title: "Galatians — Greek Exegesis",
+    excerpt: "Verse-by-verse Greek exegesis of Galatians from the Byzantine text",
+    url: "/greek/galatians/",
+    tags: ["Greek Exegesis"],
+    content: `Verse-by-verse Greek exegesis of Paul's Epistle to the Galatians (Byzantine text): parsing, sentence diagrams, textual notes, and commentary.`
+  },
+  {
+    title: "Titus — Greek Exegesis",
+    excerpt: "Verse-by-verse Greek exegesis of Titus from the Byzantine text",
+    url: "/greek/titus/",
+    tags: ["Greek Exegesis"],
+    content: `Verse-by-verse Greek exegesis of Paul's Epistle to Titus (Byzantine text): parsing, sentence diagrams, textual notes, and commentary.`
+  },
+  {
+    title: "1 John — Greek Exegesis",
+    excerpt: "Verse-by-verse Greek exegesis of 1 John from the Byzantine text",
+    url: "/greek/1john/",
+    tags: ["Greek Exegesis"],
+    content: `Verse-by-verse Greek exegesis of 1 John (Byzantine text): parsing, sentence diagrams, textual notes, and Free Grace commentary.`
+  },
+  {
+    title: "Textual Variant Charts",
+    excerpt: "Textus Receptus, Byzantine Majority Text and SBL GNT compared verse by verse",
+    url: "/greek/compare/",
+    tags: ["Greek Exegesis", "Bibliology"],
+    content: `Compare the Textus Receptus, the Byzantine Majority Text and the SBL Greek New Testament verse by verse across the whole New Testament, each with a matching English translation. About these texts Reading the parsing codes About the English`
+  },
+  {
+    title: "NT Greek Vocab",
+    excerpt: "Flashcards, quizzes and speed rounds for all 1,000 words in Mounce's BBG",
+    url: "/greek/vocabulary",
+    tags: ["Study Tools", "Greek Exegesis"],
+    content: `Interactive drills for all 1,000 words in Mounce's Basics of Biblical Greek: flashcards, multiple-choice quizzes, and timed speed rounds by BBG chapter.`
+  },
+  {
+    title: "Vocab Flashcards",
+    excerpt: "Greek vocabulary and verb-form flashcards and drills",
+    url: "/greek/flashcards",
+    tags: ["Study Tools", "Greek Exegesis"],
+    content: `Greek flashcards and drills — 1,000 vocabulary words from Mounce's BBG and 387 verb forms across all five moods. Drills NT Greek Vocabulary Verb Parsing Drills`
+  },
+  {
+    title: "Verb Parsing Drills",
+    excerpt: "Drill every NT Greek verb form with flashcards, a quiz and a speed round",
+    url: "/greek/Verb-Parsing",
+    tags: ["Study Tools", "Greek Exegesis"],
+    content: `Drill every NT Greek verb form with digital flashcards, parsing quiz, and a timed speed round.`
+  },
+  {
+    title: "Greek Verb Parsing Flowchart",
+    excerpt: "Parse any Greek indicative verb by walking a decision tree",
+    url: "/greek/parsing-flowchart",
+    tags: ["Study Tools", "Greek Exegesis"],
+    content: `Parse any Greek indicative verb by walking a decision tree: augment, reduplication, and tense formative, on forms drawn from the Greek New Testament.`
+  },
+  {
+    title: "Bible Reading Plan Generator",
+    excerpt: "Create, save and track a custom Bible reading plan",
+    url: "/bible-reading-plans",
+    tags: ["Study Tools"],
+    content: `Create a custom Bible reading plan tailored to your pace and preferences. Choose books, set your schedule, and generate a printable plan. Choose a Reading Plan Welcome Redo Plan Copy Plan`
+  },
+  {
+    title: "30-Day Discipleship Challenge",
+    excerpt: "Thirty days of Bible reading, prayer, focus and obedience, with progress tracking",
+    url: "/discipleship-challenge",
+    tags: ["Study Tools"],
+    content: `A 30-day discipleship challenge for building habits of Bible reading, prayer, focus, and obedience. Sign in to track your progress. Week 1 - Rooted in God’s Word Week 2 - Drawing Near with Prayer Week 3 - Quiet the Noise Week 4 - Living It Out Reaffirm & Reflect (Days 29-30)`
+  },
+  {
+    title: "Memory Rooms",
+    excerpt: "Memorize Scripture by placing each phrase in a classical painting",
+    url: "/memory-rooms",
+    tags: ["Study Tools"],
+    content: `Memorize Scripture with memory rooms: place each phrase of a verse in a classical painting, link them with a story, and practice until it sticks.`
+  },
+  {
+    title: "Sermon Analyzer",
+    excerpt: "Free offline Windows program that analyzes a sermon transcript",
+    url: "/sisa",
+    tags: ["Study Tools"],
+    content: `A free Windows program that reads a sermon transcript and reports where Scripture was used, what was quoted without a reference, and what the hearer was asked to do. Runs entirely offline.`
+  },
+  {
+    title: "All Blog Articles",
+    excerpt: "Full article library, filterable by theological category",
+    url: "/articles",
+    tags: [],
+    content: `Browse all Free Grace theology articles and biblical studies from Whosoever.`
   }
 ];
