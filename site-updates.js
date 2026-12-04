@@ -25,6 +25,7 @@
 */
 
 const siteUpdates = [
+  { date: "2026-12-04", text: "Word-Faith Article Published",             url: "/articles/word-faith-movement-hebrews-11-1" },
   { date: "2026-11-24", text: "Debate Format Runner",                     url: "/debate" },
   { date: "2026-11-21", text: "Sermon Analyzer Download Added",           url: "/sisa" },
   { date: "2026-11-14", text: "James 3:1 Article Published",              url: "/articles/greater-judgment-of-teachers" },
