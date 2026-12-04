@@ -1880,7 +1880,7 @@ nav a:hover::after { left: 0.9rem; right: 0.9rem; }
 .hp-start:hover { border-color: var(--gold); transform: translateY(-2px); }
 .hp-start img { width: 100%; height: 120px; object-fit: cover; border-radius: 6px; object-position: center 26%; }
 .hp-start-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; }
-.hp-start-excerpt { color: var(--text-mid); font-size: 1rem; }
+.hp-start-excerpt { color: var(--text-mid); font-size: 1rem; text-wrap: pretty; }
 .hp-start-go { color: var(--gold-light); margin-top: auto; }
 
 /* tool cards */
