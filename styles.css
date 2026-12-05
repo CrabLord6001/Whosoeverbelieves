@@ -2150,6 +2150,7 @@ header .site-title {
   -webkit-text-fill-color: #fff;
   color: #fff;
   filter: drop-shadow(0 2px 12px rgba(0,0,0,0.55));
+  text-wrap: balance;
 }
 header .site-title a { color: inherit; -webkit-text-fill-color: #fff; text-decoration: none; }
 :root.light-mode header {
@@ -2165,6 +2166,8 @@ header .site-title a { color: inherit; -webkit-text-fill-color: #fff; text-decor
 }
 @media (max-width: 480px) {
   header { height: 170px; padding-top: 1.5rem; }
+  /* phones: keep "Whosoever Believes" on one line, above the crosses */
+  header .site-title { font-size: min(1.5rem, 5.3vw); letter-spacing: 0.14em; white-space: nowrap; }
 }
 
 /* ── NAV: link group + search form ─────────────────────────────────────── */
