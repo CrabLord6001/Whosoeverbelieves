@@ -358,7 +358,7 @@
   color: var(--text);
   margin: 0 0 0.6rem;
 }
-.sg-intro .article-subtitle { margin-left: auto; margin-right: auto; }
+.sg-intro .article-subtitle { margin-left: auto; margin-right: auto; text-wrap: balance; }
 
 .sg-body > section { padding: 0; margin: 0; background: none; border: 0; box-shadow: none; max-width: none; }
 .sg-body > section::before,
@@ -399,20 +399,15 @@
 .sg-link:hover { border-color: rgba(201,168,76,0.55); background: var(--gold-faint); }
 .sg-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
-.sg-book {
-  font-family: 'Cinzel', serif;
-  font-size: 0.68rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
 .sg-title {
   font-family: 'Cormorant Garamond', serif;
   font-weight: 600;
-  font-size: 1.35rem;
+  font-size: 1.3rem;
   line-height: 1.2;
   color: var(--text);
 }
+.sg-title .sg-book { color: var(--gold); }
+.sg-title .sg-series { white-space: nowrap; }
 .sg-desc { color: var(--text-mid); font-size: 0.95rem; line-height: 1.5; }
 .sg-meta {
   margin-top: auto;
@@ -420,7 +415,7 @@
   font-size: 0.85rem;
   color: var(--text-mid);
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
 }
 .sg-go { color: var(--gold); }
 
