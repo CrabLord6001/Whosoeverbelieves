@@ -247,7 +247,7 @@
 .study-hero-title h1 {
   font-family: 'Cinzel', serif;
   font-weight: 600;
-  font-size: clamp(2.3rem, 7vw, 4.4rem);
+  font-size: var(--study-hero-h1, clamp(2.3rem, 7vw, 4.4rem));
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #fff;
@@ -264,6 +264,8 @@
   margin: 0.55rem 0 0;
   text-shadow: 0 1px 2px rgba(0,0,0,0.9), 0 0 10px rgba(0,0,0,0.7);
 }
+/* Keep the series title on one line where the screen allows; a long title sets --study-hero-h1 on its page */
+@media (min-width: 601px) { .study-hero-title h1 { white-space: nowrap; } }
 /* With the title in the image, the description below stands alone a bit larger */
 .study-intro .article-subtitle { font-size: 1.3rem; line-height: 1.6; color: var(--text-mid); max-width: 46rem; }
 .study-intro .article-byline { margin-top: 1rem; }
@@ -272,7 +274,7 @@
   .study-hero-verse p { font-size: 0.88rem; }
   .study-hero-verse cite { font-size: 0.55rem; margin-left: 0.4rem; }
   .study-hero-title { top: 34%; }
-  .study-hero-title h1 { font-size: 2rem; }
+  .study-hero-title h1 { font-size: var(--study-hero-h1, 2rem); white-space: normal; }
   .study-hero-title p { font-size: 0.62rem; margin-top: 0.35rem; }
   .study-intro .article-subtitle { font-size: 1.12rem; }
 }
@@ -341,3 +343,115 @@
     break-inside: avoid;
   }
 }
+
+/* ==========================================================================
+   STUDIES HUB (/studies/) — compact text entries grouped by Testament, no
+   images, so the list stays readable once many books are covered.
+   ========================================================================== */
+
+.sg-intro { text-align: center; }
+.sg-h1 {
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  letter-spacing: 0.1em;
+  color: var(--text);
+  margin: 0 0 0.6rem;
+}
+.sg-intro .article-subtitle { margin-left: auto; margin-right: auto; }
+
+.sg-body > section { padding: 0; margin: 0; background: none; border: 0; box-shadow: none; max-width: none; }
+.sg-body > section::before,
+.sg-body > section::after { display: none; }
+.sg-body > section + section { margin-top: 2.6rem; }
+
+.sg-h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 1.8rem;
+  color: var(--text);
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sg-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.sg-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 0.95rem 1.1rem 1rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 4px;
+  background: var(--glass);
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.sg-link:hover { border-color: rgba(201,168,76,0.55); background: var(--gold-faint); }
+.sg-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.sg-book {
+  font-family: 'Cinzel', serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.sg-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: var(--text);
+}
+.sg-desc { color: var(--text-mid); font-size: 0.95rem; line-height: 1.5; }
+.sg-meta {
+  margin-top: auto;
+  padding-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  display: flex;
+  justify-content: space-between;
+}
+.sg-go { color: var(--gold); }
+
+@media (max-width: 900px) { .sg-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .sg-list { grid-template-columns: minmax(0, 1fr); } }
+
+/* "All studies" link on each study page, left of the Expand all button */
+.study-back {
+  margin-right: auto;
+  align-self: center;
+  font-family: 'Cinzel', serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-decoration: none;
+}
+.study-back:hover { color: var(--gold-light); }
+@media print { .study-back { display: none; } }
+
+/* ===== Lesson slides (Google Slides embed) ===== */
+.study-slides { margin: 1.5rem 0 2rem; }
+.study-slides-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--glass-border);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--glass);
+}
+.study-slides-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.study-slides-open { margin: 0.5rem 0 0; font-size: 0.95rem; }
+.study-slides-open a { color: var(--gold); }
+@media print { .study-slides { display: none !important; } }

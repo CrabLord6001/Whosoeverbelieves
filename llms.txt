@@ -56,6 +56,8 @@ The site is aligned with the Grace Evangelical Society (https://faithalone.org/)
 
 ## Small Group Studies
 
+- [Small Group Studies](https://whosoeverbelieves.com/studies/): Hub listing every small group Bible study series, arranged by Old and New Testament
+- [Daniel Study](https://whosoeverbelieves.com/studies/daniel): Lesson-by-lesson small group study of Daniel with notes and discussion questions, beginning with a book overview on its setting, kings, date, structure, and prophecies
 - [Titus Study](https://whosoeverbelieves.com/studies/titus): Chapter-by-chapter small group study of Titus with notes and discussion questions
 
 ## Key Pages
