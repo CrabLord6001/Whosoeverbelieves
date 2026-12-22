@@ -450,3 +450,6 @@
 .study-slides-open { margin: 0.5rem 0 0; font-size: 0.95rem; }
 .study-slides-open a { color: var(--gold); }
 @media print { .study-slides { display: none !important; } }
+
+/* Keep each Bible reference on one line */
+.study-body a.scripture-ref { white-space: nowrap; }
